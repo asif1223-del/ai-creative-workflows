@@ -1,0 +1,6 @@
+# Example only — replace these descriptions with your own scenes.
+00:00 | Introduce the subject with a clear establishing visual.
+00:06 | Show the first key idea using a simple visual metaphor.
+00:13 | Present a concrete example that supports the narration.
+00:19 | Transition to the next idea with a new setting.
+00:26 | End with a concise visual summary.
